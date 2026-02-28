@@ -1,0 +1,15 @@
+Day 1 — Setup
+Date:
+Time spent:
+
+Today I did:
+- Created CyberLab folders
+- Installed Git
+- Created GitHub repo
+- Pushed Day01 notes + screenshot
+
+Problems / fixes:
+-
+
+Tomorrow plan:
+-
